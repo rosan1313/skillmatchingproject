@@ -1,0 +1,7 @@
+2026-11-21 18:50:56.304 WARN  [HikariPool-1 housekeeper] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3d53m50s110ms942µs900ns).
+2026-11-21 18:53:23.914 WARN  [HikariPool-1 housekeeper] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m271ms187µs200ns).
+2026-11-21 20:24:23.376 INFO  [RMI TCP Connection(529)-127.0.0.1] o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2026-11-21 20:24:23.675 INFO  [RMI TCP Connection(529)-127.0.0.1] o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8080"]
+2026-11-21 20:24:23.836 INFO  [RMI TCP Connection(529)-127.0.0.1] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-11-21 20:24:23.910 INFO  [RMI TCP Connection(529)-127.0.0.1] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-11-21 20:24:23.936 INFO  [RMI TCP Connection(529)-127.0.0.1] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.

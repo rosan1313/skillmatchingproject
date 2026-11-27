@@ -1,0 +1,5 @@
+2026-10-28 09:57:02.534 WARN  [HikariPool-1 housekeeper] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=13h45m5s917ms94µs100ns).
+2026-10-28 10:00:05.478 DEBUG [http-nio-8080-exec-3] c.c.skillmatch.config.LoggingAspect - --> SkillController.getAll
+2026-10-28 10:00:05.481 DEBUG [http-nio-8080-exec-2] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-10-28 10:00:05.749 DEBUG [http-nio-8080-exec-3] c.c.skillmatch.config.LoggingAspect - <-- SkillController.getAll completed in 271 ms
+2026-10-28 10:00:05.778 DEBUG [http-nio-8080-exec-2] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 297 ms

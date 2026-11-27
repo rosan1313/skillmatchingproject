@@ -1,0 +1,179 @@
+2026-10-26 09:57:11.055 WARN  [HikariPool-1 housekeeper] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1d20h18m33s672ms111µs201ns).
+2026-10-26 09:57:29.583 DEBUG [http-nio-8080-exec-4] c.c.skillmatch.config.LoggingAspect - --> AuditController.latest
+2026-10-26 09:57:29.584 DEBUG [http-nio-8080-exec-5] c.c.skillmatch.config.LoggingAspect - --> AllocationDecisionController.getAll
+2026-10-26 09:57:29.585 DEBUG [http-nio-8080-exec-1] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-10-26 09:57:29.641 DEBUG [http-nio-8080-exec-4] c.c.skillmatch.config.LoggingAspect - <-- AuditController.latest completed in 58 ms
+2026-10-26 09:57:29.646 DEBUG [http-nio-8080-exec-5] c.c.skillmatch.config.LoggingAspect - <-- AllocationDecisionController.getAll completed in 62 ms
+2026-10-26 09:57:29.647 DEBUG [http-nio-8080-exec-1] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 62 ms
+2026-10-26 10:36:51.854 DEBUG [http-nio-8080-exec-2] c.c.skillmatch.config.LoggingAspect - --> EmployeeController.getAll
+2026-10-26 10:36:51.851 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - --> SkillController.getAll
+2026-10-26 10:36:51.981 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - <-- SkillController.getAll completed in 131 ms
+2026-10-26 10:36:52.014 DEBUG [http-nio-8080-exec-2] c.c.skillmatch.config.LoggingAspect - <-- EmployeeController.getAll completed in 160 ms
+2026-10-26 10:36:54.146 DEBUG [http-nio-8080-exec-5] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-10-26 10:36:54.184 DEBUG [http-nio-8080-exec-5] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 38 ms
+2026-10-26 10:36:55.829 DEBUG [http-nio-8080-exec-3] c.c.skillmatch.config.LoggingAspect - --> SkillController.getAll
+2026-10-26 10:36:55.834 DEBUG [http-nio-8080-exec-3] c.c.skillmatch.config.LoggingAspect - <-- SkillController.getAll completed in 5 ms
+2026-10-26 10:36:55.849 DEBUG [http-nio-8080-exec-7] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-10-26 10:36:55.853 DEBUG [http-nio-8080-exec-7] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 4 ms
+2026-10-26 10:36:57.882 DEBUG [http-nio-8080-exec-10] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-10-26 10:36:57.891 DEBUG [http-nio-8080-exec-10] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 9 ms
+2026-10-26 10:36:58.861 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-10-26 10:36:58.869 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 8 ms
+2026-10-26 10:36:58.882 DEBUG [http-nio-8080-exec-2] c.c.skillmatch.config.LoggingAspect - --> AuditController.latest
+2026-10-26 10:36:58.898 DEBUG [http-nio-8080-exec-1] c.c.skillmatch.config.LoggingAspect - --> AllocationDecisionController.getAll
+2026-10-26 10:36:58.903 DEBUG [http-nio-8080-exec-2] c.c.skillmatch.config.LoggingAspect - <-- AuditController.latest completed in 21 ms
+2026-10-26 10:36:58.930 DEBUG [http-nio-8080-exec-1] c.c.skillmatch.config.LoggingAspect - <-- AllocationDecisionController.getAll completed in 32 ms
+2026-10-26 10:37:27.795 DEBUG [http-nio-8080-exec-5] c.c.skillmatch.config.LoggingAspect - --> SkillController.getAll
+2026-10-26 10:37:27.796 DEBUG [http-nio-8080-exec-4] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-10-26 10:37:27.799 DEBUG [http-nio-8080-exec-5] c.c.skillmatch.config.LoggingAspect - <-- SkillController.getAll completed in 4 ms
+2026-10-26 10:37:27.806 DEBUG [http-nio-8080-exec-4] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 10 ms
+2026-10-26 11:36:47.147 DEBUG [http-nio-8080-exec-8] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-10-26 11:36:47.258 DEBUG [http-nio-8080-exec-8] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 111 ms
+2026-10-26 11:36:48.929 DEBUG [http-nio-8080-exec-5] c.c.skillmatch.config.LoggingAspect - --> AllocationDecisionController.getAll
+2026-10-26 11:36:48.932 DEBUG [http-nio-8080-exec-4] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-10-26 11:36:48.933 DEBUG [http-nio-8080-exec-3] c.c.skillmatch.config.LoggingAspect - --> AuditController.latest
+2026-10-26 11:36:48.945 DEBUG [http-nio-8080-exec-4] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 13 ms
+2026-10-26 11:36:48.952 DEBUG [http-nio-8080-exec-3] c.c.skillmatch.config.LoggingAspect - <-- AuditController.latest completed in 19 ms
+2026-10-26 11:36:48.962 DEBUG [http-nio-8080-exec-5] c.c.skillmatch.config.LoggingAspect - <-- AllocationDecisionController.getAll completed in 33 ms
+2026-10-26 11:36:56.303 DEBUG [http-nio-8080-exec-8] c.c.skillmatch.config.LoggingAspect - --> EmployeeController.getAll
+2026-10-26 11:36:56.303 DEBUG [http-nio-8080-exec-9] c.c.skillmatch.config.LoggingAspect - --> SkillController.getAll
+2026-10-26 11:36:56.330 DEBUG [http-nio-8080-exec-9] c.c.skillmatch.config.LoggingAspect - <-- SkillController.getAll completed in 27 ms
+2026-10-26 11:36:56.343 DEBUG [http-nio-8080-exec-8] c.c.skillmatch.config.LoggingAspect - <-- EmployeeController.getAll completed in 40 ms
+2026-10-26 11:37:00.733 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - --> SkillController.getAll
+2026-10-26 11:37:00.738 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - <-- SkillController.getAll completed in 5 ms
+2026-10-26 11:37:05.786 DEBUG [http-nio-8080-exec-2] c.c.skillmatch.config.LoggingAspect - --> SkillController.getAll
+2026-10-26 11:37:05.786 DEBUG [http-nio-8080-exec-1] c.c.skillmatch.config.LoggingAspect - --> EmployeeController.getAll
+2026-10-26 11:37:05.790 DEBUG [http-nio-8080-exec-2] c.c.skillmatch.config.LoggingAspect - <-- SkillController.getAll completed in 4 ms
+2026-10-26 11:37:05.806 DEBUG [http-nio-8080-exec-1] c.c.skillmatch.config.LoggingAspect - <-- EmployeeController.getAll completed in 20 ms
+2026-10-26 11:37:07.379 DEBUG [http-nio-8080-exec-5] c.c.skillmatch.config.LoggingAspect - --> AuditController.latest
+2026-10-26 11:37:07.381 DEBUG [http-nio-8080-exec-3] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-10-26 11:37:07.381 DEBUG [http-nio-8080-exec-4] c.c.skillmatch.config.LoggingAspect - --> AllocationDecisionController.getAll
+2026-10-26 11:37:07.388 DEBUG [http-nio-8080-exec-5] c.c.skillmatch.config.LoggingAspect - <-- AuditController.latest completed in 9 ms
+2026-10-26 11:37:07.391 DEBUG [http-nio-8080-exec-4] c.c.skillmatch.config.LoggingAspect - <-- AllocationDecisionController.getAll completed in 10 ms
+2026-10-26 11:37:07.404 DEBUG [http-nio-8080-exec-3] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 23 ms
+2026-10-26 11:37:08.873 DEBUG [http-nio-8080-exec-10] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-10-26 11:37:08.881 DEBUG [http-nio-8080-exec-10] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 8 ms
+2026-10-26 11:37:10.248 DEBUG [http-nio-8080-exec-7] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-10-26 11:37:10.249 DEBUG [http-nio-8080-exec-9] c.c.skillmatch.config.LoggingAspect - --> SkillController.getAll
+2026-10-26 11:37:10.252 DEBUG [http-nio-8080-exec-9] c.c.skillmatch.config.LoggingAspect - <-- SkillController.getAll completed in 3 ms
+2026-10-26 11:37:10.255 DEBUG [http-nio-8080-exec-7] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 7 ms
+2026-10-26 11:37:11.848 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - --> AuditController.latest
+2026-10-26 11:37:11.854 DEBUG [http-nio-8080-exec-2] c.c.skillmatch.config.LoggingAspect - --> DashboardController.summary
+2026-10-26 11:37:11.855 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - <-- AuditController.latest completed in 7 ms
+2026-10-26 11:37:11.857 DEBUG [http-nio-8080-exec-2] c.c.s.s.impl.DashboardServiceImpl - Building dashboard summary
+2026-10-26 11:37:11.931 DEBUG [http-nio-8080-exec-2] c.c.skillmatch.config.LoggingAspect - <-- DashboardController.summary completed in 77 ms
+2026-10-26 11:38:16.170 DEBUG [http-nio-8080-exec-3] c.c.skillmatch.config.LoggingAspect - --> DashboardController.summary
+2026-10-26 11:38:16.171 DEBUG [http-nio-8080-exec-10] c.c.skillmatch.config.LoggingAspect - --> AuditController.latest
+2026-10-26 11:38:16.172 DEBUG [http-nio-8080-exec-3] c.c.s.s.impl.DashboardServiceImpl - Building dashboard summary
+2026-10-26 11:38:16.177 DEBUG [http-nio-8080-exec-10] c.c.skillmatch.config.LoggingAspect - <-- AuditController.latest completed in 6 ms
+2026-10-26 11:38:16.196 DEBUG [http-nio-8080-exec-3] c.c.skillmatch.config.LoggingAspect - <-- DashboardController.summary completed in 26 ms
+2026-10-26 11:38:46.923 DEBUG [http-nio-8080-exec-9] c.c.skillmatch.config.LoggingAspect - --> AuditController.latest
+2026-10-26 11:38:46.923 DEBUG [http-nio-8080-exec-7] c.c.skillmatch.config.LoggingAspect - --> DashboardController.summary
+2026-10-26 11:38:46.924 DEBUG [http-nio-8080-exec-7] c.c.s.s.impl.DashboardServiceImpl - Building dashboard summary
+2026-10-26 11:38:46.930 DEBUG [http-nio-8080-exec-9] c.c.skillmatch.config.LoggingAspect - <-- AuditController.latest completed in 7 ms
+2026-10-26 11:38:46.942 DEBUG [http-nio-8080-exec-7] c.c.skillmatch.config.LoggingAspect - <-- DashboardController.summary completed in 19 ms
+2026-10-26 11:39:07.355 DEBUG [http-nio-8080-exec-8] c.c.skillmatch.config.LoggingAspect - --> AuditController.latest
+2026-10-26 11:39:07.355 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - --> DashboardController.summary
+2026-10-26 11:39:07.357 DEBUG [http-nio-8080-exec-6] c.c.s.s.impl.DashboardServiceImpl - Building dashboard summary
+2026-10-26 11:39:07.361 DEBUG [http-nio-8080-exec-8] c.c.skillmatch.config.LoggingAspect - <-- AuditController.latest completed in 6 ms
+2026-10-26 11:39:07.381 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - <-- DashboardController.summary completed in 26 ms
+2026-10-26 11:39:24.896 DEBUG [http-nio-8080-exec-2] c.c.skillmatch.config.LoggingAspect - --> DashboardController.summary
+2026-10-26 11:39:24.898 DEBUG [http-nio-8080-exec-2] c.c.s.s.impl.DashboardServiceImpl - Building dashboard summary
+2026-10-26 11:39:24.899 DEBUG [http-nio-8080-exec-1] c.c.skillmatch.config.LoggingAspect - --> AuditController.latest
+2026-10-26 11:39:24.905 DEBUG [http-nio-8080-exec-1] c.c.skillmatch.config.LoggingAspect - <-- AuditController.latest completed in 6 ms
+2026-10-26 11:39:24.918 DEBUG [http-nio-8080-exec-2] c.c.skillmatch.config.LoggingAspect - <-- DashboardController.summary completed in 22 ms
+2026-10-26 12:00:13.665 DEBUG [http-nio-8080-exec-3] c.c.skillmatch.config.LoggingAspect - --> SkillController.getAll
+2026-10-26 12:00:13.668 DEBUG [http-nio-8080-exec-10] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-10-26 12:00:13.743 DEBUG [http-nio-8080-exec-3] c.c.skillmatch.config.LoggingAspect - <-- SkillController.getAll completed in 78 ms
+2026-10-26 12:00:13.756 DEBUG [http-nio-8080-exec-10] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 88 ms
+2026-10-26 12:00:16.216 DEBUG [http-nio-8080-exec-7] c.c.skillmatch.config.LoggingAspect - --> DashboardController.summary
+2026-10-26 12:00:16.216 DEBUG [http-nio-8080-exec-9] c.c.skillmatch.config.LoggingAspect - --> AuditController.latest
+2026-10-26 12:00:16.218 DEBUG [http-nio-8080-exec-7] c.c.s.s.impl.DashboardServiceImpl - Building dashboard summary
+2026-10-26 12:00:16.235 DEBUG [http-nio-8080-exec-9] c.c.skillmatch.config.LoggingAspect - <-- AuditController.latest completed in 19 ms
+2026-10-26 12:00:16.288 DEBUG [http-nio-8080-exec-7] c.c.skillmatch.config.LoggingAspect - <-- DashboardController.summary completed in 72 ms
+2026-10-26 12:00:21.479 DEBUG [http-nio-8080-exec-8] c.c.skillmatch.config.LoggingAspect - --> SkillController.getAll
+2026-10-26 12:00:21.480 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-10-26 12:00:21.483 DEBUG [http-nio-8080-exec-8] c.c.skillmatch.config.LoggingAspect - <-- SkillController.getAll completed in 4 ms
+2026-10-26 12:00:21.488 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 8 ms
+2026-10-26 12:00:36.044 DEBUG [http-nio-8080-exec-1] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-10-26 12:00:36.053 DEBUG [http-nio-8080-exec-1] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 9 ms
+2026-10-26 12:00:46.163 DEBUG [http-nio-8080-exec-10] c.c.skillmatch.config.LoggingAspect - --> AllocationDecisionController.getAll
+2026-10-26 12:00:46.163 DEBUG [http-nio-8080-exec-5] c.c.skillmatch.config.LoggingAspect - --> MatchingController.latest
+2026-10-26 12:00:46.184 DEBUG [http-nio-8080-exec-10] c.c.skillmatch.config.LoggingAspect - <-- AllocationDecisionController.getAll completed in 21 ms
+2026-10-26 12:00:46.201 DEBUG [http-nio-8080-exec-5] c.c.skillmatch.config.LoggingAspect - <-- MatchingController.latest completed in 38 ms
+2026-10-26 12:01:01.284 DEBUG [http-nio-8080-exec-8] c.c.skillmatch.config.LoggingAspect - --> MatchingController.latest
+2026-10-26 12:01:01.285 DEBUG [http-nio-8080-exec-7] c.c.skillmatch.config.LoggingAspect - --> AllocationDecisionController.getAll
+2026-10-26 12:01:01.289 DEBUG [http-nio-8080-exec-7] c.c.skillmatch.config.LoggingAspect - <-- AllocationDecisionController.getAll completed in 4 ms
+2026-10-26 12:01:01.296 DEBUG [http-nio-8080-exec-8] c.c.skillmatch.config.LoggingAspect - <-- MatchingController.latest completed in 12 ms
+2026-10-26 12:01:10.702 DEBUG [http-nio-8080-exec-4] c.c.skillmatch.config.LoggingAspect - --> AllocationDecisionController.getAll
+2026-10-26 12:01:10.702 DEBUG [http-nio-8080-exec-2] c.c.skillmatch.config.LoggingAspect - --> MatchingController.latest
+2026-10-26 12:01:10.706 DEBUG [http-nio-8080-exec-4] c.c.skillmatch.config.LoggingAspect - <-- AllocationDecisionController.getAll completed in 4 ms
+2026-10-26 12:01:10.713 DEBUG [http-nio-8080-exec-2] c.c.skillmatch.config.LoggingAspect - <-- MatchingController.latest completed in 11 ms
+2026-10-26 12:01:14.367 DEBUG [http-nio-8080-exec-10] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-10-26 12:01:14.367 DEBUG [http-nio-8080-exec-5] c.c.skillmatch.config.LoggingAspect - --> AllocationDecisionController.getAll
+2026-10-26 12:01:14.372 DEBUG [http-nio-8080-exec-3] c.c.skillmatch.config.LoggingAspect - --> AuditController.latest
+2026-10-26 12:01:14.374 DEBUG [http-nio-8080-exec-5] c.c.skillmatch.config.LoggingAspect - <-- AllocationDecisionController.getAll completed in 7 ms
+2026-10-26 12:01:14.377 DEBUG [http-nio-8080-exec-10] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 10 ms
+2026-10-26 12:01:14.383 DEBUG [http-nio-8080-exec-3] c.c.skillmatch.config.LoggingAspect - <-- AuditController.latest completed in 11 ms
+2026-10-26 12:01:22.366 DEBUG [http-nio-8080-exec-9] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-10-26 12:01:22.378 DEBUG [http-nio-8080-exec-9] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 12 ms
+2026-10-26 12:01:24.733 DEBUG [http-nio-8080-exec-8] c.c.skillmatch.config.LoggingAspect - --> AllocationDecisionController.getAll
+2026-10-26 12:01:24.733 DEBUG [http-nio-8080-exec-7] c.c.skillmatch.config.LoggingAspect - --> MatchingController.latest
+2026-10-26 12:01:24.737 DEBUG [http-nio-8080-exec-8] c.c.skillmatch.config.LoggingAspect - <-- AllocationDecisionController.getAll completed in 4 ms
+2026-10-26 12:01:24.742 DEBUG [http-nio-8080-exec-7] c.c.skillmatch.config.LoggingAspect - <-- MatchingController.latest completed in 9 ms
+2026-10-26 12:01:51.174 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - --> AuditController.latest
+2026-10-26 12:01:51.174 DEBUG [http-nio-8080-exec-1] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-10-26 12:01:51.174 DEBUG [http-nio-8080-exec-4] c.c.skillmatch.config.LoggingAspect - --> AllocationDecisionController.getAll
+2026-10-26 12:01:51.180 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - <-- AuditController.latest completed in 6 ms
+2026-10-26 12:01:51.180 DEBUG [http-nio-8080-exec-1] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 6 ms
+2026-10-26 12:01:51.182 DEBUG [http-nio-8080-exec-4] c.c.skillmatch.config.LoggingAspect - <-- AllocationDecisionController.getAll completed in 8 ms
+2026-10-26 12:01:54.412 DEBUG [http-nio-8080-exec-2] c.c.skillmatch.config.LoggingAspect - --> SkillController.getAll
+2026-10-26 12:01:54.413 DEBUG [http-nio-8080-exec-5] c.c.skillmatch.config.LoggingAspect - --> EmployeeController.getAll
+2026-10-26 12:01:54.416 DEBUG [http-nio-8080-exec-2] c.c.skillmatch.config.LoggingAspect - <-- SkillController.getAll completed in 4 ms
+2026-10-26 12:01:54.431 DEBUG [http-nio-8080-exec-5] c.c.skillmatch.config.LoggingAspect - <-- EmployeeController.getAll completed in 18 ms
+2026-10-26 12:02:32.479 DEBUG [http-nio-8080-exec-10] c.c.skillmatch.config.LoggingAspect - --> SkillController.getAll
+2026-10-26 12:02:32.485 DEBUG [http-nio-8080-exec-10] c.c.skillmatch.config.LoggingAspect - <-- SkillController.getAll completed in 6 ms
+2026-10-26 12:02:45.368 DEBUG [http-nio-8080-exec-3] c.c.skillmatch.config.LoggingAspect - --> SkillController.getAll
+2026-10-26 12:02:45.368 DEBUG [http-nio-8080-exec-9] c.c.skillmatch.config.LoggingAspect - --> EmployeeController.getAll
+2026-10-26 12:02:45.372 DEBUG [http-nio-8080-exec-3] c.c.skillmatch.config.LoggingAspect - <-- SkillController.getAll completed in 4 ms
+2026-10-26 12:02:45.386 DEBUG [http-nio-8080-exec-9] c.c.skillmatch.config.LoggingAspect - <-- EmployeeController.getAll completed in 18 ms
+2026-10-26 12:02:48.650 DEBUG [http-nio-8080-exec-8] c.c.skillmatch.config.LoggingAspect - --> AllocationDecisionController.getAll
+2026-10-26 12:02:48.650 DEBUG [http-nio-8080-exec-1] c.c.skillmatch.config.LoggingAspect - --> AuditController.latest
+2026-10-26 12:02:48.650 DEBUG [http-nio-8080-exec-7] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-10-26 12:02:48.655 DEBUG [http-nio-8080-exec-8] c.c.skillmatch.config.LoggingAspect - <-- AllocationDecisionController.getAll completed in 5 ms
+2026-10-26 12:02:48.656 DEBUG [http-nio-8080-exec-7] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 6 ms
+2026-10-26 12:02:48.656 DEBUG [http-nio-8080-exec-1] c.c.skillmatch.config.LoggingAspect - <-- AuditController.latest completed in 6 ms
+2026-10-26 12:02:52.320 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-10-26 12:02:52.332 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 12 ms
+2026-10-26 12:51:50.877 DEBUG [http-nio-8080-exec-8] c.c.skillmatch.config.LoggingAspect - --> AuditController.latest
+2026-10-26 12:51:50.877 DEBUG [http-nio-8080-exec-9] c.c.skillmatch.config.LoggingAspect - --> DashboardController.summary
+2026-10-26 12:51:50.899 DEBUG [http-nio-8080-exec-9] c.c.s.s.impl.DashboardServiceImpl - Building dashboard summary
+2026-10-26 12:51:50.972 DEBUG [http-nio-8080-exec-8] c.c.skillmatch.config.LoggingAspect - <-- AuditController.latest completed in 95 ms
+2026-10-26 12:51:51.025 DEBUG [http-nio-8080-exec-9] c.c.skillmatch.config.LoggingAspect - <-- DashboardController.summary completed in 148 ms
+2026-10-26 12:51:56.470 DEBUG [http-nio-8080-exec-4] c.c.skillmatch.config.LoggingAspect - --> SkillController.getAll
+2026-10-26 12:51:56.476 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-10-26 12:51:56.492 DEBUG [http-nio-8080-exec-4] c.c.skillmatch.config.LoggingAspect - <-- SkillController.getAll completed in 22 ms
+2026-10-26 12:51:56.497 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 21 ms
+2026-10-26 12:51:58.161 DEBUG [http-nio-8080-exec-5] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-10-26 12:51:58.169 DEBUG [http-nio-8080-exec-5] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 8 ms
+2026-10-26 12:52:00.067 DEBUG [http-nio-8080-exec-3] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-10-26 12:52:00.069 DEBUG [http-nio-8080-exec-8] c.c.skillmatch.config.LoggingAspect - --> AuditController.latest
+2026-10-26 12:52:00.074 DEBUG [http-nio-8080-exec-8] c.c.skillmatch.config.LoggingAspect - <-- AuditController.latest completed in 5 ms
+2026-10-26 12:52:00.078 DEBUG [http-nio-8080-exec-3] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 11 ms
+2026-10-26 12:52:00.096 DEBUG [http-nio-8080-exec-9] c.c.skillmatch.config.LoggingAspect - --> AllocationDecisionController.getAll
+2026-10-26 12:52:00.119 DEBUG [http-nio-8080-exec-9] c.c.skillmatch.config.LoggingAspect - <-- AllocationDecisionController.getAll completed in 23 ms
+2026-10-26 12:52:01.700 DEBUG [http-nio-8080-exec-1] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-10-26 12:52:01.700 DEBUG [http-nio-8080-exec-7] c.c.skillmatch.config.LoggingAspect - --> SkillController.getAll
+2026-10-26 12:52:01.705 DEBUG [http-nio-8080-exec-7] c.c.skillmatch.config.LoggingAspect - <-- SkillController.getAll completed in 5 ms
+2026-10-26 12:52:01.708 DEBUG [http-nio-8080-exec-1] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 8 ms
+2026-10-26 12:52:03.954 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - --> DashboardController.summary
+2026-10-26 12:52:03.954 DEBUG [http-nio-8080-exec-4] c.c.skillmatch.config.LoggingAspect - --> AuditController.latest
+2026-10-26 12:52:03.955 DEBUG [http-nio-8080-exec-6] c.c.s.s.impl.DashboardServiceImpl - Building dashboard summary
+2026-10-26 12:52:03.964 DEBUG [http-nio-8080-exec-4] c.c.skillmatch.config.LoggingAspect - <-- AuditController.latest completed in 10 ms
+2026-10-26 12:52:03.977 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - <-- DashboardController.summary completed in 23 ms
+2026-10-26 18:07:09.404 WARN  [HikariPool-1 housekeeper] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=43m29s258ms521µs100ns).
+2026-10-26 18:12:30.066 DEBUG [http-nio-8080-exec-7] c.c.skillmatch.config.LoggingAspect - --> DashboardController.summary
+2026-10-26 18:12:30.066 DEBUG [http-nio-8080-exec-9] c.c.skillmatch.config.LoggingAspect - --> AuditController.latest
+2026-10-26 18:12:30.083 DEBUG [http-nio-8080-exec-7] c.c.s.s.impl.DashboardServiceImpl - Building dashboard summary
+2026-10-26 18:12:30.177 DEBUG [http-nio-8080-exec-9] c.c.skillmatch.config.LoggingAspect - <-- AuditController.latest completed in 111 ms
+2026-10-26 18:12:30.250 DEBUG [http-nio-8080-exec-7] c.c.skillmatch.config.LoggingAspect - <-- DashboardController.summary completed in 184 ms

@@ -1,0 +1,724 @@
+2026-11-05 09:59:32.096 WARN  [HikariPool-1 housekeeper] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16h5s744ms474µs599ns).
+2026-11-05 10:25:51.239 DEBUG [http-nio-8080-exec-1] c.c.skillmatch.config.LoggingAspect - --> DashboardController.summary
+2026-11-05 10:25:51.239 DEBUG [http-nio-8080-exec-4] c.c.skillmatch.config.LoggingAspect - --> AuditController.latest
+2026-11-05 10:25:51.336 DEBUG [http-nio-8080-exec-1] c.c.s.s.impl.DashboardServiceImpl - Building dashboard summary
+2026-11-05 10:25:51.513 DEBUG [http-nio-8080-exec-4] c.c.skillmatch.config.LoggingAspect - <-- AuditController.latest completed in 274 ms
+2026-11-05 10:25:51.651 DEBUG [http-nio-8080-exec-1] c.c.skillmatch.config.LoggingAspect - <-- DashboardController.summary completed in 412 ms
+2026-11-05 10:26:48.095 DEBUG [http-nio-8080-exec-8] c.c.skillmatch.config.LoggingAspect - --> SkillController.getAll
+2026-11-05 10:26:48.134 DEBUG [http-nio-8080-exec-8] c.c.skillmatch.config.LoggingAspect - <-- SkillController.getAll completed in 39 ms
+2026-11-05 10:26:50.830 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - --> SkillController.getAll
+2026-11-05 10:26:50.838 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - <-- SkillController.getAll completed in 8 ms
+2026-11-05 10:26:50.844 DEBUG [http-nio-8080-exec-7] c.c.skillmatch.config.LoggingAspect - --> EmployeeController.getAll
+2026-11-05 10:26:50.896 DEBUG [http-nio-8080-exec-7] c.c.skillmatch.config.LoggingAspect - <-- EmployeeController.getAll completed in 52 ms
+2026-11-05 10:27:03.616 DEBUG [http-nio-8080-exec-2] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-11-05 10:27:03.617 DEBUG [http-nio-8080-exec-10] c.c.skillmatch.config.LoggingAspect - --> AllocationDecisionController.getAll
+2026-11-05 10:27:03.623 DEBUG [http-nio-8080-exec-9] c.c.skillmatch.config.LoggingAspect - --> AuditController.latest
+2026-11-05 10:27:03.639 DEBUG [http-nio-8080-exec-2] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 23 ms
+2026-11-05 10:27:03.699 DEBUG [http-nio-8080-exec-10] c.c.skillmatch.config.LoggingAspect - <-- AllocationDecisionController.getAll completed in 82 ms
+2026-11-05 10:27:03.699 DEBUG [http-nio-8080-exec-9] c.c.skillmatch.config.LoggingAspect - <-- AuditController.latest completed in 76 ms
+2026-11-05 10:27:14.119 DEBUG [http-nio-8080-exec-3] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-11-05 10:27:14.129 DEBUG [http-nio-8080-exec-3] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 10 ms
+2026-11-05 10:27:16.274 DEBUG [http-nio-8080-exec-4] c.c.skillmatch.config.LoggingAspect - --> AllocationDecisionController.getAll
+2026-11-05 10:27:16.274 DEBUG [http-nio-8080-exec-5] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-11-05 10:27:16.274 DEBUG [http-nio-8080-exec-1] c.c.skillmatch.config.LoggingAspect - --> AuditController.latest
+2026-11-05 10:27:16.281 DEBUG [http-nio-8080-exec-5] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 7 ms
+2026-11-05 10:27:16.283 DEBUG [http-nio-8080-exec-4] c.c.skillmatch.config.LoggingAspect - <-- AllocationDecisionController.getAll completed in 9 ms
+2026-11-05 10:27:16.283 DEBUG [http-nio-8080-exec-1] c.c.skillmatch.config.LoggingAspect - <-- AuditController.latest completed in 9 ms
+2026-11-05 10:27:41.200 DEBUG [http-nio-8080-exec-8] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-11-05 10:27:41.211 DEBUG [http-nio-8080-exec-8] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 11 ms
+2026-11-05 10:27:42.674 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - --> SkillController.getAll
+2026-11-05 10:27:42.674 DEBUG [http-nio-8080-exec-7] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-11-05 10:27:42.678 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - <-- SkillController.getAll completed in 8 ms
+2026-11-05 10:27:42.683 DEBUG [http-nio-8080-exec-7] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 9 ms
+2026-11-05 10:27:45.661 DEBUG [http-nio-8080-exec-2] c.c.skillmatch.config.LoggingAspect - --> DashboardController.summary
+2026-11-05 10:27:45.661 DEBUG [http-nio-8080-exec-10] c.c.skillmatch.config.LoggingAspect - --> AuditController.latest
+2026-11-05 10:27:45.662 DEBUG [http-nio-8080-exec-2] c.c.s.s.impl.DashboardServiceImpl - Building dashboard summary
+2026-11-05 10:27:45.669 DEBUG [http-nio-8080-exec-10] c.c.skillmatch.config.LoggingAspect - <-- AuditController.latest completed in 8 ms
+2026-11-05 10:27:45.686 DEBUG [http-nio-8080-exec-2] c.c.skillmatch.config.LoggingAspect - <-- DashboardController.summary completed in 25 ms
+2026-11-05 11:26:39.776 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - --> SkillController.getAll
+2026-11-05 11:26:39.776 DEBUG [http-nio-8080-exec-8] c.c.skillmatch.config.LoggingAspect - --> EmployeeController.getAll
+2026-11-05 11:26:39.943 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - <-- SkillController.getAll completed in 168 ms
+2026-11-05 11:26:39.973 DEBUG [http-nio-8080-exec-8] c.c.skillmatch.config.LoggingAspect - <-- EmployeeController.getAll completed in 197 ms
+2026-11-05 11:41:32.153 DEBUG [http-nio-8080-exec-1] c.c.skillmatch.config.LoggingAspect - --> AllocationDecisionController.getAll
+2026-11-05 11:41:32.150 DEBUG [http-nio-8080-exec-5] c.c.skillmatch.config.LoggingAspect - --> AuditController.latest
+2026-11-05 11:41:32.153 DEBUG [http-nio-8080-exec-4] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-11-05 11:41:32.267 DEBUG [http-nio-8080-exec-5] c.c.skillmatch.config.LoggingAspect - <-- AuditController.latest completed in 117 ms
+2026-11-05 11:41:32.280 DEBUG [http-nio-8080-exec-1] c.c.skillmatch.config.LoggingAspect - <-- AllocationDecisionController.getAll completed in 127 ms
+2026-11-05 11:41:32.281 DEBUG [http-nio-8080-exec-4] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 128 ms
+2026-11-05 11:41:40.788 DEBUG [http-nio-8080-exec-8] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-11-05 11:41:40.804 DEBUG [http-nio-8080-exec-8] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 16 ms
+2026-11-05 11:41:43.431 DEBUG [http-nio-8080-exec-2] c.c.skillmatch.config.LoggingAspect - --> AllocationDecisionController.getAll
+2026-11-05 11:41:43.432 DEBUG [http-nio-8080-exec-9] c.c.skillmatch.config.LoggingAspect - --> MatchingController.latest
+2026-11-05 11:41:43.455 DEBUG [http-nio-8080-exec-2] c.c.skillmatch.config.LoggingAspect - <-- AllocationDecisionController.getAll completed in 24 ms
+2026-11-05 11:41:43.492 DEBUG [http-nio-8080-exec-9] c.c.skillmatch.config.LoggingAspect - <-- MatchingController.latest completed in 60 ms
+2026-11-05 11:42:14.032 DEBUG [http-nio-8080-exec-3] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-11-05 11:42:14.033 DEBUG [http-nio-8080-exec-4] c.c.skillmatch.config.LoggingAspect - --> SkillController.getAll
+2026-11-05 11:42:14.040 DEBUG [http-nio-8080-exec-3] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 8 ms
+2026-11-05 11:42:14.063 DEBUG [http-nio-8080-exec-4] c.c.skillmatch.config.LoggingAspect - <-- SkillController.getAll completed in 30 ms
+2026-11-05 11:42:17.317 DEBUG [http-nio-8080-exec-1] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-11-05 11:42:17.326 DEBUG [http-nio-8080-exec-1] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 9 ms
+2026-11-05 11:42:23.263 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - --> SkillController.getAll
+2026-11-05 11:42:23.263 DEBUG [http-nio-8080-exec-5] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-11-05 11:42:23.266 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - <-- SkillController.getAll completed in 3 ms
+2026-11-05 11:42:23.274 DEBUG [http-nio-8080-exec-5] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 11 ms
+2026-11-05 11:42:30.638 DEBUG [http-nio-8080-exec-10] c.c.skillmatch.config.LoggingAspect - --> AuditController.latest
+2026-11-05 11:42:30.638 DEBUG [http-nio-8080-exec-8] c.c.skillmatch.config.LoggingAspect - --> AllocationDecisionController.getAll
+2026-11-05 11:42:30.638 DEBUG [http-nio-8080-exec-7] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-11-05 11:42:30.647 DEBUG [http-nio-8080-exec-10] c.c.skillmatch.config.LoggingAspect - <-- AuditController.latest completed in 9 ms
+2026-11-05 11:42:30.648 DEBUG [http-nio-8080-exec-7] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 10 ms
+2026-11-05 11:42:30.650 DEBUG [http-nio-8080-exec-8] c.c.skillmatch.config.LoggingAspect - <-- AllocationDecisionController.getAll completed in 12 ms
+2026-11-05 11:42:32.523 DEBUG [http-nio-8080-exec-2] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-11-05 11:42:32.531 DEBUG [http-nio-8080-exec-2] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 8 ms
+2026-11-05 11:42:34.475 DEBUG [http-nio-8080-exec-3] c.c.skillmatch.config.LoggingAspect - --> SkillController.getAll
+2026-11-05 11:42:34.475 DEBUG [http-nio-8080-exec-9] c.c.skillmatch.config.LoggingAspect - --> EmployeeController.getAll
+2026-11-05 11:42:34.478 DEBUG [http-nio-8080-exec-3] c.c.skillmatch.config.LoggingAspect - <-- SkillController.getAll completed in 3 ms
+2026-11-05 11:42:34.496 DEBUG [http-nio-8080-exec-9] c.c.skillmatch.config.LoggingAspect - <-- EmployeeController.getAll completed in 21 ms
+2026-11-05 11:42:37.444 DEBUG [http-nio-8080-exec-4] c.c.skillmatch.config.LoggingAspect - --> SkillController.getAll
+2026-11-05 11:42:37.447 DEBUG [http-nio-8080-exec-4] c.c.skillmatch.config.LoggingAspect - <-- SkillController.getAll completed in 3 ms
+2026-11-05 11:42:41.113 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - --> AuditController.latest
+2026-11-05 11:42:41.120 DEBUG [http-nio-8080-exec-5] c.c.skillmatch.config.LoggingAspect - --> DashboardController.summary
+2026-11-05 11:42:41.123 DEBUG [http-nio-8080-exec-5] c.c.s.s.impl.DashboardServiceImpl - Building dashboard summary
+2026-11-05 11:42:41.123 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - <-- AuditController.latest completed in 10 ms
+2026-11-05 11:42:41.184 DEBUG [http-nio-8080-exec-5] c.c.skillmatch.config.LoggingAspect - <-- DashboardController.summary completed in 64 ms
+2026-11-05 11:42:44.479 DEBUG [http-nio-8080-exec-10] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-11-05 11:42:44.479 DEBUG [http-nio-8080-exec-7] c.c.skillmatch.config.LoggingAspect - --> SkillController.getAll
+2026-11-05 11:42:44.484 DEBUG [http-nio-8080-exec-7] c.c.skillmatch.config.LoggingAspect - <-- SkillController.getAll completed in 5 ms
+2026-11-05 11:42:44.489 DEBUG [http-nio-8080-exec-10] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 10 ms
+2026-11-05 11:43:10.999 DEBUG [http-nio-8080-exec-2] c.c.skillmatch.config.LoggingAspect - --> DashboardController.summary
+2026-11-05 11:43:10.999 DEBUG [http-nio-8080-exec-8] c.c.skillmatch.config.LoggingAspect - --> AuditController.latest
+2026-11-05 11:43:11.006 DEBUG [http-nio-8080-exec-2] c.c.s.s.impl.DashboardServiceImpl - Building dashboard summary
+2026-11-05 11:43:11.010 DEBUG [http-nio-8080-exec-8] c.c.skillmatch.config.LoggingAspect - <-- AuditController.latest completed in 11 ms
+2026-11-05 11:43:11.026 DEBUG [http-nio-8080-exec-2] c.c.skillmatch.config.LoggingAspect - <-- DashboardController.summary completed in 27 ms
+2026-11-05 12:10:15.957 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-11-05 12:10:15.957 DEBUG [http-nio-8080-exec-5] c.c.skillmatch.config.LoggingAspect - --> SkillController.getAll
+2026-11-05 12:10:16.056 DEBUG [http-nio-8080-exec-5] c.c.skillmatch.config.LoggingAspect - <-- SkillController.getAll completed in 98 ms
+2026-11-05 12:10:16.070 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 113 ms
+2026-11-05 14:57:25.219 DEBUG [http-nio-8080-exec-2] c.c.skillmatch.config.LoggingAspect - --> SkillController.getAll
+2026-11-05 14:57:25.222 DEBUG [http-nio-8080-exec-8] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-11-05 14:57:25.345 DEBUG [http-nio-8080-exec-2] c.c.skillmatch.config.LoggingAspect - <-- SkillController.getAll completed in 126 ms
+2026-11-05 14:57:25.369 DEBUG [http-nio-8080-exec-8] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 147 ms
+2026-11-05 14:58:53.186 DEBUG [http-nio-8080-exec-1] c.c.skillmatch.config.LoggingAspect - --> SkillController.getAll
+2026-11-05 14:58:53.192 DEBUG [http-nio-8080-exec-4] c.c.skillmatch.config.LoggingAspect - --> EmployeeController.getAll
+2026-11-05 14:58:53.192 DEBUG [http-nio-8080-exec-1] c.c.skillmatch.config.LoggingAspect - <-- SkillController.getAll completed in 6 ms
+2026-11-05 14:58:53.241 DEBUG [http-nio-8080-exec-4] c.c.skillmatch.config.LoggingAspect - <-- EmployeeController.getAll completed in 49 ms
+2026-11-05 14:59:22.082 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - --> SkillController.getAll
+2026-11-05 14:59:22.082 DEBUG [http-nio-8080-exec-5] c.c.skillmatch.config.LoggingAspect - --> EmployeeController.getAll
+2026-11-05 14:59:22.086 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - <-- SkillController.getAll completed in 4 ms
+2026-11-05 14:59:22.098 DEBUG [http-nio-8080-exec-5] c.c.skillmatch.config.LoggingAspect - <-- EmployeeController.getAll completed in 16 ms
+2026-11-05 15:20:53.674 ERROR [http-nio-8080-exec-8] c.c.s.e.GlobalExceptionHandler - Unexpected error [POST /api/auth/login]
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource api/auth/login.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:585)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:206)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1736)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2026-11-05 15:21:03.560 ERROR [http-nio-8080-exec-3] c.c.s.e.GlobalExceptionHandler - Unexpected error [POST /api/auth/login]
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource api/auth/login.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:585)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:206)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1736)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2026-11-05 15:21:44.815 ERROR [http-nio-8080-exec-9] c.c.s.e.GlobalExceptionHandler - Unexpected error [POST /api/auth/login]
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource api/auth/login.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:585)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:206)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1736)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2026-11-05 15:37:06.138 ERROR [http-nio-8080-exec-1] c.c.s.e.GlobalExceptionHandler - Unexpected error [POST /api/auth/login]
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource api/auth/login.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:585)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:206)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1736)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2026-11-05 15:37:18.280 ERROR [http-nio-8080-exec-4] c.c.s.e.GlobalExceptionHandler - Unexpected error [POST /api/auth/login]
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource api/auth/login.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:585)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:206)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1736)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2026-11-05 15:41:49.586 ERROR [http-nio-8080-exec-6] c.c.s.e.GlobalExceptionHandler - Unexpected error [POST /api/auth/login]
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource api/auth/login.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:585)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:206)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1736)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2026-11-05 15:42:21.080 ERROR [http-nio-8080-exec-5] c.c.s.e.GlobalExceptionHandler - Unexpected error [POST /api/auth/login]
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource api/auth/login.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:585)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:206)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1736)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2026-11-05 16:11:30.273 INFO  [RMI TCP Connection(5321)-127.0.0.1] o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2026-11-05 16:11:30.669 INFO  [RMI TCP Connection(5321)-127.0.0.1] o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8080"]
+2026-11-05 16:11:30.859 INFO  [RMI TCP Connection(5321)-127.0.0.1] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-11-05 16:11:30.988 INFO  [RMI TCP Connection(5321)-127.0.0.1] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-11-05 16:11:31.031 INFO  [RMI TCP Connection(5321)-127.0.0.1] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-11-05 16:11:47.318 INFO  [background-preinit] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-11-05 16:11:47.356 INFO  [main] c.c.s.SkillMatchingApplication - Starting SkillMatchingApplication using Java 17.0.12 with PID 16036 (D:\skill-matching-resource-allocation\skill-matching-system\backend\target\classes started by rosan.sahoo in D:\skill-matching-resource-allocation\skill-matching-system\backend)
+2026-11-05 16:11:47.356 DEBUG [main] c.c.s.SkillMatchingApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-11-05 16:11:47.357 INFO  [main] c.c.s.SkillMatchingApplication - No active profile set, falling back to 1 default profile: "default"
+2026-11-05 16:11:48.397 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-05 16:11:48.495 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 90 ms. Found 10 JPA repository interfaces.
+2026-11-05 16:11:48.617 WARN  [main] o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: java.lang.IllegalArgumentException: No visible constructors in class com.csm.skillmatch.config.CorsConfig
+2026-11-05 16:11:48.625 INFO  [main] o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-11-05 16:11:48.637 ERROR [main] o.s.boot.SpringApplication - Application run failed
+java.lang.IllegalArgumentException: No visible constructors in class com.csm.skillmatch.config.CorsConfig
+	at org.springframework.cglib.proxy.Enhancer.filterConstructors(Enhancer.java:755)
+	at org.springframework.cglib.proxy.Enhancer.generateClass(Enhancer.java:656)
+	at org.springframework.cglib.transform.TransformingClassGenerator.generateClass(TransformingClassGenerator.java:35)
+	at org.springframework.cglib.core.DefaultGeneratorStrategy.generate(DefaultGeneratorStrategy.java:26)
+	at org.springframework.cglib.core.ClassLoaderAwareGeneratorStrategy.generate(ClassLoaderAwareGeneratorStrategy.java:57)
+	at org.springframework.cglib.core.AbstractClassGenerator.generate(AbstractClassGenerator.java:366)
+	at org.springframework.cglib.proxy.Enhancer.generate(Enhancer.java:575)
+	at org.springframework.cglib.core.AbstractClassGenerator$ClassLoaderData.lambda$new$1(AbstractClassGenerator.java:107)
+	at org.springframework.cglib.core.internal.LoadingCache.lambda$createEntry$1(LoadingCache.java:52)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at org.springframework.cglib.core.internal.LoadingCache.createEntry(LoadingCache.java:57)
+	at org.springframework.cglib.core.internal.LoadingCache.get(LoadingCache.java:34)
+	at org.springframework.cglib.core.AbstractClassGenerator$ClassLoaderData.get(AbstractClassGenerator.java:130)
+	at org.springframework.cglib.core.AbstractClassGenerator.create(AbstractClassGenerator.java:317)
+	at org.springframework.cglib.proxy.Enhancer.createHelper(Enhancer.java:562)
+	at org.springframework.cglib.proxy.Enhancer.createClass(Enhancer.java:407)
+	at org.springframework.context.annotation.ConfigurationClassEnhancer.createClass(ConfigurationClassEnhancer.java:138)
+	at org.springframework.context.annotation.ConfigurationClassEnhancer.enhance(ConfigurationClassEnhancer.java:109)
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.enhanceConfigurationClasses(ConfigurationClassPostProcessor.java:533)
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.postProcessBeanFactory(ConfigurationClassPostProcessor.java:310)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:363)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:153)
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:788)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:606)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:334)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1343)
+	at com.csm.skillmatch.SkillMatchingApplication.main(SkillMatchingApplication.java:9)
+2026-11-05 16:12:23.664 INFO  [background-preinit] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-11-05 16:12:23.694 INFO  [main] c.c.s.SkillMatchingApplication - Starting SkillMatchingApplication using Java 17.0.12 with PID 18436 (D:\skill-matching-resource-allocation\skill-matching-system\backend\target\classes started by rosan.sahoo in D:\skill-matching-resource-allocation\skill-matching-system\backend)
+2026-11-05 16:12:23.695 DEBUG [main] c.c.s.SkillMatchingApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-11-05 16:12:23.696 INFO  [main] c.c.s.SkillMatchingApplication - No active profile set, falling back to 1 default profile: "default"
+2026-11-05 16:12:24.323 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-05 16:12:24.420 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 92 ms. Found 10 JPA repository interfaces.
+2026-11-05 16:12:24.542 WARN  [main] o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: java.lang.IllegalArgumentException: No visible constructors in class com.csm.skillmatch.config.CorsConfig
+2026-11-05 16:12:24.550 INFO  [main] o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-11-05 16:12:24.562 ERROR [main] o.s.boot.SpringApplication - Application run failed
+java.lang.IllegalArgumentException: No visible constructors in class com.csm.skillmatch.config.CorsConfig
+	at org.springframework.cglib.proxy.Enhancer.filterConstructors(Enhancer.java:755)
+	at org.springframework.cglib.proxy.Enhancer.generateClass(Enhancer.java:656)
+	at org.springframework.cglib.transform.TransformingClassGenerator.generateClass(TransformingClassGenerator.java:35)
+	at org.springframework.cglib.core.DefaultGeneratorStrategy.generate(DefaultGeneratorStrategy.java:26)
+	at org.springframework.cglib.core.ClassLoaderAwareGeneratorStrategy.generate(ClassLoaderAwareGeneratorStrategy.java:57)
+	at org.springframework.cglib.core.AbstractClassGenerator.generate(AbstractClassGenerator.java:366)
+	at org.springframework.cglib.proxy.Enhancer.generate(Enhancer.java:575)
+	at org.springframework.cglib.core.AbstractClassGenerator$ClassLoaderData.lambda$new$1(AbstractClassGenerator.java:107)
+	at org.springframework.cglib.core.internal.LoadingCache.lambda$createEntry$1(LoadingCache.java:52)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at org.springframework.cglib.core.internal.LoadingCache.createEntry(LoadingCache.java:57)
+	at org.springframework.cglib.core.internal.LoadingCache.get(LoadingCache.java:34)
+	at org.springframework.cglib.core.AbstractClassGenerator$ClassLoaderData.get(AbstractClassGenerator.java:130)
+	at org.springframework.cglib.core.AbstractClassGenerator.create(AbstractClassGenerator.java:317)
+	at org.springframework.cglib.proxy.Enhancer.createHelper(Enhancer.java:562)
+	at org.springframework.cglib.proxy.Enhancer.createClass(Enhancer.java:407)
+	at org.springframework.context.annotation.ConfigurationClassEnhancer.createClass(ConfigurationClassEnhancer.java:138)
+	at org.springframework.context.annotation.ConfigurationClassEnhancer.enhance(ConfigurationClassEnhancer.java:109)
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.enhanceConfigurationClasses(ConfigurationClassPostProcessor.java:533)
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.postProcessBeanFactory(ConfigurationClassPostProcessor.java:310)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:363)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:153)
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:788)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:606)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:334)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1343)
+	at com.csm.skillmatch.SkillMatchingApplication.main(SkillMatchingApplication.java:9)
+2026-11-05 16:12:42.827 INFO  [background-preinit] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-11-05 16:12:42.855 INFO  [main] c.c.s.SkillMatchingApplication - Starting SkillMatchingApplication using Java 17.0.12 with PID 15920 (D:\skill-matching-resource-allocation\skill-matching-system\backend\target\classes started by rosan.sahoo in D:\skill-matching-resource-allocation\skill-matching-system\backend)
+2026-11-05 16:12:42.855 DEBUG [main] c.c.s.SkillMatchingApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-11-05 16:12:42.856 INFO  [main] c.c.s.SkillMatchingApplication - No active profile set, falling back to 1 default profile: "default"
+2026-11-05 16:12:43.597 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-05 16:12:43.736 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 131 ms. Found 10 JPA repository interfaces.
+2026-11-05 16:12:43.865 WARN  [main] o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: java.lang.IllegalArgumentException: No visible constructors in class com.csm.skillmatch.config.CorsConfig
+2026-11-05 16:12:43.874 INFO  [main] o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-11-05 16:12:43.895 ERROR [main] o.s.boot.SpringApplication - Application run failed
+java.lang.IllegalArgumentException: No visible constructors in class com.csm.skillmatch.config.CorsConfig
+	at org.springframework.cglib.proxy.Enhancer.filterConstructors(Enhancer.java:755)
+	at org.springframework.cglib.proxy.Enhancer.generateClass(Enhancer.java:656)
+	at org.springframework.cglib.transform.TransformingClassGenerator.generateClass(TransformingClassGenerator.java:35)
+	at org.springframework.cglib.core.DefaultGeneratorStrategy.generate(DefaultGeneratorStrategy.java:26)
+	at org.springframework.cglib.core.ClassLoaderAwareGeneratorStrategy.generate(ClassLoaderAwareGeneratorStrategy.java:57)
+	at org.springframework.cglib.core.AbstractClassGenerator.generate(AbstractClassGenerator.java:366)
+	at org.springframework.cglib.proxy.Enhancer.generate(Enhancer.java:575)
+	at org.springframework.cglib.core.AbstractClassGenerator$ClassLoaderData.lambda$new$1(AbstractClassGenerator.java:107)
+	at org.springframework.cglib.core.internal.LoadingCache.lambda$createEntry$1(LoadingCache.java:52)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at org.springframework.cglib.core.internal.LoadingCache.createEntry(LoadingCache.java:57)
+	at org.springframework.cglib.core.internal.LoadingCache.get(LoadingCache.java:34)
+	at org.springframework.cglib.core.AbstractClassGenerator$ClassLoaderData.get(AbstractClassGenerator.java:130)
+	at org.springframework.cglib.core.AbstractClassGenerator.create(AbstractClassGenerator.java:317)
+	at org.springframework.cglib.proxy.Enhancer.createHelper(Enhancer.java:562)
+	at org.springframework.cglib.proxy.Enhancer.createClass(Enhancer.java:407)
+	at org.springframework.context.annotation.ConfigurationClassEnhancer.createClass(ConfigurationClassEnhancer.java:138)
+	at org.springframework.context.annotation.ConfigurationClassEnhancer.enhance(ConfigurationClassEnhancer.java:109)
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.enhanceConfigurationClasses(ConfigurationClassPostProcessor.java:533)
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.postProcessBeanFactory(ConfigurationClassPostProcessor.java:310)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:363)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:153)
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:788)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:606)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:334)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1343)
+	at com.csm.skillmatch.SkillMatchingApplication.main(SkillMatchingApplication.java:9)
+2026-11-05 16:20:56.034 INFO  [background-preinit] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-11-05 16:20:56.068 INFO  [main] c.c.s.SkillMatchingApplication - Starting SkillMatchingApplication using Java 17.0.12 with PID 18740 (D:\skill-matching-resource-allocation\skill-matching-system\backend\target\classes started by rosan.sahoo in D:\skill-matching-resource-allocation\skill-matching-system\backend)
+2026-11-05 16:20:56.069 DEBUG [main] c.c.s.SkillMatchingApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-11-05 16:20:56.070 INFO  [main] c.c.s.SkillMatchingApplication - No active profile set, falling back to 1 default profile: "default"
+2026-11-05 16:20:56.868 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-05 16:20:56.995 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 118 ms. Found 10 JPA repository interfaces.
+2026-11-05 16:20:57.535 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-11-05 16:20:57.543 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-11-05 16:20:57.545 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-11-05 16:20:57.545 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-11-05 16:20:57.598 INFO  [main] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-11-05 16:20:57.598 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1497 ms
+2026-11-05 16:20:57.724 INFO  [main] o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-11-05 16:20:57.783 INFO  [main] org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-11-05 16:20:57.812 INFO  [main] o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-11-05 16:20:58.011 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-05 16:20:58.034 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-11-05 16:20:58.170 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@661db63e
+2026-11-05 16:20:58.172 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-11-05 16:20:59.081 INFO  [main] o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-05 16:20:59.404 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-05 16:20:59.711 DEBUG [main] c.c.s.security.JwtAuthFilter - Filter 'jwtAuthFilter' configured for use
+2026-11-05 16:20:59.983 INFO  [main] o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-11-05 16:21:00.337 WARN  [main] c.c.s.service.GeminiMatchingService - Gemini API key is missing. Using Java-generated explanations.
+2026-11-05 16:21:00.440 WARN  [main] o.s.b.a.s.s.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: bd6ef34b-7a63-4bca-ae18-dac571793dd8
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-11-05 16:21:00.677 INFO  [main] o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@179dc2, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@1802badc, org.springframework.security.web.context.SecurityContextHolderFilter@6dd0e2f4, org.springframework.security.web.header.HeaderWriterFilter@307ca947, org.springframework.web.filter.CorsFilter@3a089620, org.springframework.security.web.authentication.logout.LogoutFilter@4664fef, com.csm.skillmatch.security.JwtAuthFilter@3b0d9da, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@292237cd, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@797a5b31, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@2cbb9702, org.springframework.security.web.session.SessionManagementFilter@50a1c2f3, org.springframework.security.web.access.ExceptionTranslationFilter@8d40f07, org.springframework.security.web.access.intercept.AuthorizationFilter@3cd3cf6b]
+2026-11-05 16:21:00.939 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-11-05 16:21:00.967 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2026-11-05 16:21:00.974 INFO  [main] c.c.s.SkillMatchingApplication - Started SkillMatchingApplication in 5.329 seconds (process running for 6.364)
+2026-11-05 16:21:01.034 INFO  [main] c.c.s.config.DataInitializer - Demo data seeding skipped
+2026-11-05 16:21:56.878 INFO  [RMI TCP Connection(8)-127.0.0.1] o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2026-11-05 16:21:56.882 INFO  [RMI TCP Connection(8)-127.0.0.1] o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8080"]
+2026-11-05 16:21:56.900 INFO  [RMI TCP Connection(8)-127.0.0.1] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-11-05 16:21:56.903 INFO  [RMI TCP Connection(8)-127.0.0.1] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-11-05 16:21:56.911 INFO  [RMI TCP Connection(8)-127.0.0.1] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-11-05 16:22:07.192 INFO  [background-preinit] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-11-05 16:22:07.230 INFO  [main] c.c.s.SkillMatchingApplication - Starting SkillMatchingApplication using Java 17.0.12 with PID 7552 (D:\skill-matching-resource-allocation\skill-matching-system\backend\target\classes started by rosan.sahoo in D:\skill-matching-resource-allocation\skill-matching-system\backend)
+2026-11-05 16:22:07.230 DEBUG [main] c.c.s.SkillMatchingApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-11-05 16:22:07.231 INFO  [main] c.c.s.SkillMatchingApplication - No active profile set, falling back to 1 default profile: "default"
+2026-11-05 16:22:07.875 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-05 16:22:08.001 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 119 ms. Found 10 JPA repository interfaces.
+2026-11-05 16:22:08.120 WARN  [main] o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: java.lang.IllegalArgumentException: No visible constructors in class com.csm.skillmatch.config.CorsConfig
+2026-11-05 16:22:08.127 INFO  [main] o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-11-05 16:22:08.139 ERROR [main] o.s.boot.SpringApplication - Application run failed
+java.lang.IllegalArgumentException: No visible constructors in class com.csm.skillmatch.config.CorsConfig
+	at org.springframework.cglib.proxy.Enhancer.filterConstructors(Enhancer.java:755)
+	at org.springframework.cglib.proxy.Enhancer.generateClass(Enhancer.java:656)
+	at org.springframework.cglib.transform.TransformingClassGenerator.generateClass(TransformingClassGenerator.java:35)
+	at org.springframework.cglib.core.DefaultGeneratorStrategy.generate(DefaultGeneratorStrategy.java:26)
+	at org.springframework.cglib.core.ClassLoaderAwareGeneratorStrategy.generate(ClassLoaderAwareGeneratorStrategy.java:57)
+	at org.springframework.cglib.core.AbstractClassGenerator.generate(AbstractClassGenerator.java:366)
+	at org.springframework.cglib.proxy.Enhancer.generate(Enhancer.java:575)
+	at org.springframework.cglib.core.AbstractClassGenerator$ClassLoaderData.lambda$new$1(AbstractClassGenerator.java:107)
+	at org.springframework.cglib.core.internal.LoadingCache.lambda$createEntry$1(LoadingCache.java:52)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at org.springframework.cglib.core.internal.LoadingCache.createEntry(LoadingCache.java:57)
+	at org.springframework.cglib.core.internal.LoadingCache.get(LoadingCache.java:34)
+	at org.springframework.cglib.core.AbstractClassGenerator$ClassLoaderData.get(AbstractClassGenerator.java:130)
+	at org.springframework.cglib.core.AbstractClassGenerator.create(AbstractClassGenerator.java:317)
+	at org.springframework.cglib.proxy.Enhancer.createHelper(Enhancer.java:562)
+	at org.springframework.cglib.proxy.Enhancer.createClass(Enhancer.java:407)
+	at org.springframework.context.annotation.ConfigurationClassEnhancer.createClass(ConfigurationClassEnhancer.java:138)
+	at org.springframework.context.annotation.ConfigurationClassEnhancer.enhance(ConfigurationClassEnhancer.java:109)
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.enhanceConfigurationClasses(ConfigurationClassPostProcessor.java:533)
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.postProcessBeanFactory(ConfigurationClassPostProcessor.java:310)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:363)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:153)
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:788)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:606)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:334)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1343)
+	at com.csm.skillmatch.SkillMatchingApplication.main(SkillMatchingApplication.java:9)
+2026-11-05 16:22:24.729 INFO  [background-preinit] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-11-05 16:22:24.763 INFO  [main] c.c.s.SkillMatchingApplication - Starting SkillMatchingApplication using Java 17.0.12 with PID 28088 (D:\skill-matching-resource-allocation\skill-matching-system\backend\target\classes started by rosan.sahoo in D:\skill-matching-resource-allocation\skill-matching-system\backend)
+2026-11-05 16:22:24.763 DEBUG [main] c.c.s.SkillMatchingApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-11-05 16:22:24.764 INFO  [main] c.c.s.SkillMatchingApplication - No active profile set, falling back to 1 default profile: "default"
+2026-11-05 16:22:25.361 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-05 16:22:25.483 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 115 ms. Found 10 JPA repository interfaces.
+2026-11-05 16:22:25.992 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-11-05 16:22:26.000 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-11-05 16:22:26.001 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-11-05 16:22:26.001 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-11-05 16:22:26.044 INFO  [main] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-11-05 16:22:26.045 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1250 ms
+2026-11-05 16:22:26.168 INFO  [main] o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-11-05 16:22:26.227 INFO  [main] org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-11-05 16:22:26.256 INFO  [main] o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-11-05 16:22:26.425 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-05 16:22:26.448 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-11-05 16:22:26.562 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7a3c99f1
+2026-11-05 16:22:26.564 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-11-05 16:22:27.453 INFO  [main] o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-05 16:22:27.557 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-05 16:22:27.833 DEBUG [main] c.c.s.security.JwtAuthFilter - Filter 'jwtAuthFilter' configured for use
+2026-11-05 16:22:28.096 INFO  [main] o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-11-05 16:22:28.415 WARN  [main] c.c.s.service.GeminiMatchingService - Gemini API key is missing. Using Java-generated explanations.
+2026-11-05 16:22:28.520 WARN  [main] o.s.b.a.s.s.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 8c6caa9d-5f92-4d5b-9b8a-65c2d1c3abe8
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-11-05 16:22:28.721 INFO  [main] o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@4a58d05d, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@3af1b643, org.springframework.security.web.context.SecurityContextHolderFilter@7c068c7b, org.springframework.security.web.header.HeaderWriterFilter@33dcbdc2, org.springframework.web.filter.CorsFilter@79c514e4, org.springframework.security.web.authentication.logout.LogoutFilter@4d2dc60, com.csm.skillmatch.security.JwtAuthFilter@7a0df38e, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@207fce87, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@67171221, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@233d40da, org.springframework.security.web.session.SessionManagementFilter@b38dc7d, org.springframework.security.web.access.ExceptionTranslationFilter@74bca236, org.springframework.security.web.access.intercept.AuthorizationFilter@53a20aab]
+2026-11-05 16:22:28.962 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-11-05 16:22:28.985 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2026-11-05 16:22:28.992 INFO  [main] c.c.s.SkillMatchingApplication - Started SkillMatchingApplication in 4.548 seconds (process running for 5.173)
+2026-11-05 16:22:29.049 INFO  [main] c.c.s.config.DataInitializer - Demo data seeding skipped
+2026-11-05 16:23:04.904 INFO  [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-05 16:23:04.905 INFO  [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-11-05 16:23:04.907 INFO  [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-11-05 16:23:05.092 DEBUG [http-nio-8080-exec-2] c.c.skillmatch.config.LoggingAspect - --> AuthController.login
+2026-11-05 16:23:05.392 DEBUG [http-nio-8080-exec-2] c.c.s.service.impl.AuditServiceImpl - AUDIT user=admin action=LOGIN entity=USER#1
+2026-11-05 16:23:05.567 DEBUG [http-nio-8080-exec-2] c.c.skillmatch.config.LoggingAspect - <-- AuthController.login completed in 475 ms
+2026-11-05 16:23:05.739 DEBUG [http-nio-8080-exec-4] c.c.skillmatch.config.LoggingAspect - --> AuditController.latest
+2026-11-05 16:23:05.739 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - --> DashboardController.summary
+2026-11-05 16:23:05.741 DEBUG [http-nio-8080-exec-6] c.c.s.s.impl.DashboardServiceImpl - Building dashboard summary
+2026-11-05 16:23:05.761 DEBUG [http-nio-8080-exec-4] c.c.skillmatch.config.LoggingAspect - <-- AuditController.latest completed in 22 ms
+2026-11-05 16:23:05.811 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - <-- DashboardController.summary completed in 72 ms
+2026-11-05 16:23:21.383 DEBUG [http-nio-8080-exec-10] c.c.skillmatch.config.LoggingAspect - --> SkillController.getAll
+2026-11-05 16:23:21.385 DEBUG [http-nio-8080-exec-9] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-11-05 16:23:21.398 DEBUG [http-nio-8080-exec-10] c.c.skillmatch.config.LoggingAspect - <-- SkillController.getAll completed in 15 ms
+2026-11-05 16:23:21.437 DEBUG [http-nio-8080-exec-9] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 52 ms
+2026-11-05 16:23:22.732 DEBUG [http-nio-8080-exec-2] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-11-05 16:23:22.744 DEBUG [http-nio-8080-exec-2] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 12 ms
+2026-11-05 16:23:25.945 DEBUG [http-nio-8080-exec-3] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-11-05 16:23:25.947 DEBUG [http-nio-8080-exec-4] c.c.skillmatch.config.LoggingAspect - --> AuditController.latest
+2026-11-05 16:23:25.959 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - --> AllocationDecisionController.getAll
+2026-11-05 16:23:25.960 DEBUG [http-nio-8080-exec-3] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 15 ms
+2026-11-05 16:23:25.961 DEBUG [http-nio-8080-exec-4] c.c.skillmatch.config.LoggingAspect - <-- AuditController.latest completed in 14 ms
+2026-11-05 16:23:25.984 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - <-- AllocationDecisionController.getAll completed in 25 ms
+2026-11-05 16:23:29.739 DEBUG [http-nio-8080-exec-8] c.c.skillmatch.config.LoggingAspect - --> SkillController.getAll
+2026-11-05 16:23:29.744 DEBUG [http-nio-8080-exec-8] c.c.skillmatch.config.LoggingAspect - <-- SkillController.getAll completed in 5 ms
+2026-11-05 16:23:29.745 DEBUG [http-nio-8080-exec-10] c.c.skillmatch.config.LoggingAspect - --> EmployeeController.getAll
+2026-11-05 16:23:29.774 DEBUG [http-nio-8080-exec-10] c.c.skillmatch.config.LoggingAspect - <-- EmployeeController.getAll completed in 29 ms
+2026-11-05 16:23:30.971 DEBUG [http-nio-8080-exec-9] c.c.skillmatch.config.LoggingAspect - --> SkillController.getAll
+2026-11-05 16:23:30.978 DEBUG [http-nio-8080-exec-9] c.c.skillmatch.config.LoggingAspect - <-- SkillController.getAll completed in 7 ms
+2026-11-05 16:23:32.087 DEBUG [http-nio-8080-exec-2] c.c.skillmatch.config.LoggingAspect - --> UserController.getAll
+2026-11-05 16:23:32.094 DEBUG [http-nio-8080-exec-2] c.c.skillmatch.config.LoggingAspect - <-- UserController.getAll completed in 7 ms
+2026-11-05 16:24:01.545 DEBUG [http-nio-8080-exec-5] c.c.skillmatch.config.LoggingAspect - --> AuthController.login
+2026-11-05 16:24:01.686 DEBUG [http-nio-8080-exec-5] c.c.s.service.impl.AuditServiceImpl - AUDIT user=admin action=LOGIN entity=USER#1
+2026-11-05 16:24:01.693 DEBUG [http-nio-8080-exec-5] c.c.skillmatch.config.LoggingAspect - <-- AuthController.login completed in 148 ms
+2026-11-05 16:24:01.725 DEBUG [http-nio-8080-exec-3] c.c.skillmatch.config.LoggingAspect - --> ProjectRequirementController.getAll
+2026-11-05 16:24:01.737 DEBUG [http-nio-8080-exec-3] c.c.skillmatch.config.LoggingAspect - <-- ProjectRequirementController.getAll completed in 12 ms
+2026-11-05 16:24:04.271 DEBUG [http-nio-8080-exec-4] c.c.skillmatch.config.LoggingAspect - --> AuditController.latest
+2026-11-05 16:24:04.271 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - --> DashboardController.summary
+2026-11-05 16:24:04.272 DEBUG [http-nio-8080-exec-6] c.c.s.s.impl.DashboardServiceImpl - Building dashboard summary
+2026-11-05 16:24:04.281 DEBUG [http-nio-8080-exec-4] c.c.skillmatch.config.LoggingAspect - <-- AuditController.latest completed in 10 ms
+2026-11-05 16:24:04.304 DEBUG [http-nio-8080-exec-6] c.c.skillmatch.config.LoggingAspect - <-- DashboardController.summary completed in 33 ms
+2026-11-05 16:25:03.326 DEBUG [http-nio-8080-exec-8] c.c.skillmatch.config.LoggingAspect - --> AuthController.login
+2026-11-05 16:25:03.489 DEBUG [http-nio-8080-exec-8] c.c.s.service.impl.AuditServiceImpl - AUDIT user=admin action=LOGIN entity=USER#1
+2026-11-05 16:25:03.501 DEBUG [http-nio-8080-exec-8] c.c.skillmatch.config.LoggingAspect - <-- AuthController.login completed in 175 ms
+2026-11-05 16:25:03.558 DEBUG [http-nio-8080-exec-9] c.c.skillmatch.config.LoggingAspect - --> AuditController.latest
+2026-11-05 16:25:03.562 DEBUG [http-nio-8080-exec-10] c.c.skillmatch.config.LoggingAspect - --> DashboardController.summary
+2026-11-05 16:25:03.566 DEBUG [http-nio-8080-exec-10] c.c.s.s.impl.DashboardServiceImpl - Building dashboard summary
+2026-11-05 16:25:03.567 DEBUG [http-nio-8080-exec-9] c.c.skillmatch.config.LoggingAspect - <-- AuditController.latest completed in 9 ms
+2026-11-05 16:25:03.602 DEBUG [http-nio-8080-exec-10] c.c.skillmatch.config.LoggingAspect - <-- DashboardController.summary completed in 40 ms
+2026-11-05 17:37:05.862 DEBUG [http-nio-8080-exec-3] c.c.skillmatch.config.LoggingAspect - --> AuthController.login
+2026-11-05 17:37:06.189 DEBUG [http-nio-8080-exec-3] c.c.s.service.impl.AuditServiceImpl - AUDIT user=admin action=LOGIN entity=USER#1
+2026-11-05 17:37:06.230 DEBUG [http-nio-8080-exec-3] c.c.skillmatch.config.LoggingAspect - <-- AuthController.login completed in 370 ms
+2026-11-05 17:37:06.386 DEBUG [http-nio-8080-exec-8] c.c.skillmatch.config.LoggingAspect - --> AuditController.latest
+2026-11-05 17:37:06.388 DEBUG [http-nio-8080-exec-7] c.c.skillmatch.config.LoggingAspect - --> DashboardController.summary
+2026-11-05 17:37:06.390 DEBUG [http-nio-8080-exec-7] c.c.s.s.impl.DashboardServiceImpl - Building dashboard summary
+2026-11-05 17:37:06.402 DEBUG [http-nio-8080-exec-8] c.c.skillmatch.config.LoggingAspect - <-- AuditController.latest completed in 16 ms
+2026-11-05 17:37:06.457 DEBUG [http-nio-8080-exec-7] c.c.skillmatch.config.LoggingAspect - <-- DashboardController.summary completed in 68 ms

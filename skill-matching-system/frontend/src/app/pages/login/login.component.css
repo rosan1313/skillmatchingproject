@@ -1,0 +1,102 @@
+/*  
+    :host { display: block; }
+    .login-page {
+      position: relative;
+      min-height: 100vh;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      font-family: 'Roboto', 'Segoe UI', Arial, sans-serif;
+      color: #fff;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 0% 100%, #0b2c69 0%, rgba(11, 44, 105, 0) 52%),
+        radial-gradient(circle at 42% 105%, rgba(255, 255, 255, .13) 0, rgba(255, 255, 255, 0) 30%),
+        linear-gradient(100deg, #3d61ac 0%, #5f81c4 48%, #a3b3d7 100%);
+    }
+    .login-page::before {
+      content: '';
+      position: absolute; left: 12%; bottom: -34%;
+      width: 62vw; height: 62vw; max-width: 900px; max-height: 900px;
+      border-radius: 50%;
+      border: 70px solid rgba(255, 255, 255, .035);
+      pointer-events: none;
+    }
+
+    .brand-side {
+      position: relative; z-index: 1;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: 40px 18px 170px;
+      text-align: center;
+    }
+    .mark { width: 92px; height: 92px; }
+    .mark path { fill: none; stroke: #fff; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
+    .brand-name { margin: 18px 0 38px; font: 600 40px/1.1 'Roboto', 'Segoe UI', Arial, sans-serif; letter-spacing: .5px; }
+    .notice { max-width: 645px; font-size: 14.5px; line-height: 1.55; font-weight: 400; margin: 0; }
+
+    .form-side {
+      position: relative; z-index: 1;
+      display: flex; align-items: center; justify-content: flex-start;
+      padding: 0 24px 120px 6px;
+    }
+    .card {
+      width: 100%; max-width: 478px;
+      background: #fff; color: #1b2f5b;
+      border-radius: 22px;
+      padding: 46px 50px 52px 41px;
+      box-shadow: 0 10px 40px rgba(7, 28, 70, .18);
+    }
+    .card label { display: block; font-size: 15px; font-weight: 400; color: #1c3560; margin-bottom: 22px; }
+    .card label[for='password'] { margin-top: 30px; }
+    .field {
+      display: block; width: 100%; height: 31px;
+      padding: 0 10px; font: 400 12px 'Roboto', 'Segoe UI', Arial, sans-serif; color: #111;
+      background: #e8eefb; border: 0; border-bottom: 1px solid #7a8aae; border-radius: 0;
+      outline: none;
+    }
+    .field:focus { background: #e0e9fb; border-bottom: 2px solid #0d2f6b; }
+    .pw-row { display: flex; align-items: stretch; }
+    .pw-row .field { flex: 1; }
+    .eye {
+      width: 35px; height: 31px; padding: 0; display: grid; place-items: center;
+      background: #eef0f6; border: 0; color: #1b2f5b; cursor: pointer;
+    }
+    .eye:hover { background: #e2e6f1; }
+    .eye:focus-visible, .forgot:focus-visible, .sign-in:focus-visible { outline: 2px solid #0d2f6b; outline-offset: 2px; }
+    .forgot-row { text-align: right; margin: 14px 0 18px; }
+    .forgot { background: none; border: 0; padding: 0; font: 400 13px 'Roboto', Arial, sans-serif; color: #2b22e6; cursor: pointer; }
+    .forgot:hover { text-decoration: underline; }
+    .msg { min-height: 0; margin: 0 0 8px; font-size: 13px; line-height: 1.35; }
+    .msg:empty { display: none; }
+    .msg.error { color: #b42318; }
+    .msg.info { color: #1c3560; background: #e8eefb; padding: 6px 8px; border-radius: 4px; }
+    .sign-in {
+      width: calc(100% - 2px); margin-left: 2px; height: 45px;
+      background: #0d2f6b; color: #fff; border: 1px solid #0a2556; border-radius: 5px;
+      font: 500 24px 'Roboto', 'Segoe UI', Arial, sans-serif; cursor: pointer;
+      transition: background .15s;
+    }
+    .sign-in:hover:not(:disabled) { background: #0a2556; }
+    .sign-in:disabled { opacity: .7; cursor: progress; }
+
+    .foot {
+      position: absolute; left: 0; right: 0; bottom: 0; z-index: 1;
+      display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap;
+      padding: 0 119px 12px 18px;
+    }
+    .copy { font-size: 14px; font-weight: 700; }
+    .follow { display: flex; align-items: center; gap: 12px; font-size: 18px; font-weight: 400; }
+    .follow span { margin-right: 2px; }
+    .follow a { display: inline-grid; place-items: center; width: 28px; height: 28px; color: #fff; }
+    .follow a:hover { opacity: .8; }
+    .follow svg { width: 26px; height: 26px; }
+
+    @media (max-width: 900px) {
+      .login-page { grid-template-columns: 1fr; padding-bottom: 80px; }
+      .brand-side { padding: 36px 18px 8px; }
+      .brand-name { margin-bottom: 14px; }
+      .notice { display: none; }
+      .form-side { justify-content: center; padding: 18px 16px 24px; }
+      .card { padding: 32px 26px 36px; }
+      .foot { padding: 0 16px 12px; justify-content: center; }
+    }
+   */

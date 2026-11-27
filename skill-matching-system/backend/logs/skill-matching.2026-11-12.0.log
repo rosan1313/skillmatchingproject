@@ -1,0 +1,4 @@
+2026-11-12 10:09:07.723 WARN  [HikariPool-1 housekeeper] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=14h27m47s678ms283µs900ns).
+2026-11-12 14:03:59.060 WARN  [HikariPool-1 housekeeper] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=56m19s870ms9µs400ns).
+2026-11-12 14:44:10.523 WARN  [HikariPool-1 housekeeper] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=40m11s482ms887µs900ns).
+2026-11-12 18:34:25.983 WARN  [HikariPool-1 housekeeper] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m42s228ms360µs800ns).
